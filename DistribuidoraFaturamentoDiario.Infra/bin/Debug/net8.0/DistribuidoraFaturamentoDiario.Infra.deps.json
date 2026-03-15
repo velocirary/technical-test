@@ -1,0 +1,39 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "DistribuidoraFaturamentoDiario.Infra/1.0.0": {
+        "dependencies": {
+          "DistribuidoraFaturamentoDiario.Domain": "1.0.0"
+        },
+        "runtime": {
+          "DistribuidoraFaturamentoDiario.Infra.dll": {}
+        }
+      },
+      "DistribuidoraFaturamentoDiario.Domain/1.0.0": {
+        "runtime": {
+          "DistribuidoraFaturamentoDiario.Domain.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      }
+    }
+  },
+  "libraries": {
+    "DistribuidoraFaturamentoDiario.Infra/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "DistribuidoraFaturamentoDiario.Domain/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

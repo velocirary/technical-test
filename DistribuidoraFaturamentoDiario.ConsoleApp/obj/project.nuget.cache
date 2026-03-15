@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "PQxFTCDK/kg=",
+  "success": true,
+  "projectFilePath": "R:\\Work\\Projetinhos\\DistribuidoraFaturamentoDiario\\Desafio_Target_Sistemas\\DistribuidoraFaturamentoDiario.ConsoleApp\\DistribuidoraFaturamentoDiario.ConsoleApp.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\raryo\\.nuget\\packages\\microsoft.extensions.dependencyinjection\\10.0.4\\microsoft.extensions.dependencyinjection.10.0.4.nupkg.sha512",
+    "C:\\Users\\raryo\\.nuget\\packages\\microsoft.extensions.dependencyinjection.abstractions\\10.0.4\\microsoft.extensions.dependencyinjection.abstractions.10.0.4.nupkg.sha512"
+  ],
+  "logs": []
+}

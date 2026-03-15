@@ -1,0 +1,11 @@
+R:\Work\Projetinhos\DistribuidoraFaturamentoDiario\DistribuidoraFaturamentoDiario\obj\Debug\net8.0\DistribuidoraFaturamentoDiario.Domain.GeneratedMSBuildEditorConfig.editorconfig
+R:\Work\Projetinhos\DistribuidoraFaturamentoDiario\DistribuidoraFaturamentoDiario\obj\Debug\net8.0\DistribuidoraFaturamentoDiario.Domain.AssemblyInfoInputs.cache
+R:\Work\Projetinhos\DistribuidoraFaturamentoDiario\DistribuidoraFaturamentoDiario\obj\Debug\net8.0\DistribuidoraFaturamentoDiario.Domain.AssemblyInfo.cs
+R:\Work\Projetinhos\DistribuidoraFaturamentoDiario\DistribuidoraFaturamentoDiario\obj\Debug\net8.0\DistribuidoraFaturamentoDiario.Domain.csproj.CoreCompileInputs.cache
+R:\Work\Projetinhos\DistribuidoraFaturamentoDiario\DistribuidoraFaturamentoDiario\bin\Debug\net8.0\DistribuidoraFaturamentoDiario.Domain.deps.json
+R:\Work\Projetinhos\DistribuidoraFaturamentoDiario\DistribuidoraFaturamentoDiario\bin\Debug\net8.0\DistribuidoraFaturamentoDiario.Domain.dll
+R:\Work\Projetinhos\DistribuidoraFaturamentoDiario\DistribuidoraFaturamentoDiario\bin\Debug\net8.0\DistribuidoraFaturamentoDiario.Domain.pdb
+R:\Work\Projetinhos\DistribuidoraFaturamentoDiario\DistribuidoraFaturamentoDiario\obj\Debug\net8.0\DistribuidoraFaturamentoDiario.Domain.dll
+R:\Work\Projetinhos\DistribuidoraFaturamentoDiario\DistribuidoraFaturamentoDiario\obj\Debug\net8.0\refint\DistribuidoraFaturamentoDiario.Domain.dll
+R:\Work\Projetinhos\DistribuidoraFaturamentoDiario\DistribuidoraFaturamentoDiario\obj\Debug\net8.0\DistribuidoraFaturamentoDiario.Domain.pdb
+R:\Work\Projetinhos\DistribuidoraFaturamentoDiario\DistribuidoraFaturamentoDiario\obj\Debug\net8.0\ref\DistribuidoraFaturamentoDiario.Domain.dll

@@ -1,0 +1,15 @@
+R:\Work\Projetinhos\DistribuidoraFaturamentoDiario\DistribuidoraFaturamentoDiario.Service\obj\Debug\net8.0\DistribuidoraFaturamentoDiario.Service.GeneratedMSBuildEditorConfig.editorconfig
+R:\Work\Projetinhos\DistribuidoraFaturamentoDiario\DistribuidoraFaturamentoDiario.Service\obj\Debug\net8.0\DistribuidoraFaturamentoDiario.Service.AssemblyInfoInputs.cache
+R:\Work\Projetinhos\DistribuidoraFaturamentoDiario\DistribuidoraFaturamentoDiario.Service\obj\Debug\net8.0\DistribuidoraFaturamentoDiario.Service.AssemblyInfo.cs
+R:\Work\Projetinhos\DistribuidoraFaturamentoDiario\DistribuidoraFaturamentoDiario.Service\obj\Debug\net8.0\DistribuidoraFaturamentoDiario.Service.csproj.CoreCompileInputs.cache
+R:\Work\Projetinhos\DistribuidoraFaturamentoDiario\DistribuidoraFaturamentoDiario.Service\bin\Debug\net8.0\DistribuidoraFaturamentoDiario.Service.deps.json
+R:\Work\Projetinhos\DistribuidoraFaturamentoDiario\DistribuidoraFaturamentoDiario.Service\bin\Debug\net8.0\DistribuidoraFaturamentoDiario.Service.dll
+R:\Work\Projetinhos\DistribuidoraFaturamentoDiario\DistribuidoraFaturamentoDiario.Service\bin\Debug\net8.0\DistribuidoraFaturamentoDiario.Service.pdb
+R:\Work\Projetinhos\DistribuidoraFaturamentoDiario\DistribuidoraFaturamentoDiario.Service\bin\Debug\net8.0\DistribuidoraFaturamentoDiario.Domain.dll
+R:\Work\Projetinhos\DistribuidoraFaturamentoDiario\DistribuidoraFaturamentoDiario.Service\bin\Debug\net8.0\DistribuidoraFaturamentoDiario.Domain.pdb
+R:\Work\Projetinhos\DistribuidoraFaturamentoDiario\DistribuidoraFaturamentoDiario.Service\obj\Debug\net8.0\DistribuidoraFaturamentoDiario.Service.csproj.AssemblyReference.cache
+R:\Work\Projetinhos\DistribuidoraFaturamentoDiario\DistribuidoraFaturamentoDiario.Service\obj\Debug\net8.0\Distribu.A133C398.Up2Date
+R:\Work\Projetinhos\DistribuidoraFaturamentoDiario\DistribuidoraFaturamentoDiario.Service\obj\Debug\net8.0\DistribuidoraFaturamentoDiario.Service.dll
+R:\Work\Projetinhos\DistribuidoraFaturamentoDiario\DistribuidoraFaturamentoDiario.Service\obj\Debug\net8.0\refint\DistribuidoraFaturamentoDiario.Service.dll
+R:\Work\Projetinhos\DistribuidoraFaturamentoDiario\DistribuidoraFaturamentoDiario.Service\obj\Debug\net8.0\DistribuidoraFaturamentoDiario.Service.pdb
+R:\Work\Projetinhos\DistribuidoraFaturamentoDiario\DistribuidoraFaturamentoDiario.Service\obj\Debug\net8.0\ref\DistribuidoraFaturamentoDiario.Service.dll

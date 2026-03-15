@@ -1,0 +1,15 @@
+R:\Work\Projetinhos\DistribuidoraFaturamentoDiario\DistribuidoraFaturamentoDiario.Infra\obj\Debug\net8.0\DistribuidoraFaturamentoDiario.Infra.GeneratedMSBuildEditorConfig.editorconfig
+R:\Work\Projetinhos\DistribuidoraFaturamentoDiario\DistribuidoraFaturamentoDiario.Infra\obj\Debug\net8.0\DistribuidoraFaturamentoDiario.Infra.AssemblyInfoInputs.cache
+R:\Work\Projetinhos\DistribuidoraFaturamentoDiario\DistribuidoraFaturamentoDiario.Infra\obj\Debug\net8.0\DistribuidoraFaturamentoDiario.Infra.AssemblyInfo.cs
+R:\Work\Projetinhos\DistribuidoraFaturamentoDiario\DistribuidoraFaturamentoDiario.Infra\obj\Debug\net8.0\DistribuidoraFaturamentoDiario.Infra.csproj.CoreCompileInputs.cache
+R:\Work\Projetinhos\DistribuidoraFaturamentoDiario\DistribuidoraFaturamentoDiario.Infra\bin\Debug\net8.0\DistribuidoraFaturamentoDiario.Infra.deps.json
+R:\Work\Projetinhos\DistribuidoraFaturamentoDiario\DistribuidoraFaturamentoDiario.Infra\bin\Debug\net8.0\DistribuidoraFaturamentoDiario.Infra.dll
+R:\Work\Projetinhos\DistribuidoraFaturamentoDiario\DistribuidoraFaturamentoDiario.Infra\bin\Debug\net8.0\DistribuidoraFaturamentoDiario.Infra.pdb
+R:\Work\Projetinhos\DistribuidoraFaturamentoDiario\DistribuidoraFaturamentoDiario.Infra\bin\Debug\net8.0\DistribuidoraFaturamentoDiario.Domain.dll
+R:\Work\Projetinhos\DistribuidoraFaturamentoDiario\DistribuidoraFaturamentoDiario.Infra\bin\Debug\net8.0\DistribuidoraFaturamentoDiario.Domain.pdb
+R:\Work\Projetinhos\DistribuidoraFaturamentoDiario\DistribuidoraFaturamentoDiario.Infra\obj\Debug\net8.0\DistribuidoraFaturamentoDiario.Infra.csproj.AssemblyReference.cache
+R:\Work\Projetinhos\DistribuidoraFaturamentoDiario\DistribuidoraFaturamentoDiario.Infra\obj\Debug\net8.0\Distribu.13990772.Up2Date
+R:\Work\Projetinhos\DistribuidoraFaturamentoDiario\DistribuidoraFaturamentoDiario.Infra\obj\Debug\net8.0\DistribuidoraFaturamentoDiario.Infra.dll
+R:\Work\Projetinhos\DistribuidoraFaturamentoDiario\DistribuidoraFaturamentoDiario.Infra\obj\Debug\net8.0\refint\DistribuidoraFaturamentoDiario.Infra.dll
+R:\Work\Projetinhos\DistribuidoraFaturamentoDiario\DistribuidoraFaturamentoDiario.Infra\obj\Debug\net8.0\DistribuidoraFaturamentoDiario.Infra.pdb
+R:\Work\Projetinhos\DistribuidoraFaturamentoDiario\DistribuidoraFaturamentoDiario.Infra\obj\Debug\net8.0\ref\DistribuidoraFaturamentoDiario.Infra.dll

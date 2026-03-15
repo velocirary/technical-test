@@ -1,0 +1,26 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net8.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.Extensions.DependencyInjection" Version="10.0.4" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\DistribuidoraFaturamentoDiario.Infra\DistribuidoraFaturamentoDiario.Infra.csproj" />
+    <ProjectReference Include="..\DistribuidoraFaturamentoDiario.Service\DistribuidoraFaturamentoDiario.Service.csproj" />
+    <ProjectReference Include="..\DistribuidoraFaturamentoDiario\DistribuidoraFaturamentoDiario.Domain.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <None Update="faturamento.json">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+  </ItemGroup>
+
+</Project>
